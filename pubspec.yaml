@@ -1,0 +1,54 @@
+name: recipe_app
+description: A recipe app using TheMealDB API
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  provider: ^6.1.2
+  http: ^1.2.1
+  cached_network_image: ^3.3.1
+  # connectivity_plus: ^6.0.3 
+  google_fonts: ^6.2.1
+  # url_launcher: ^6.3.0
+  flutter_secure_storage: ^9.0.0 
+  flutter_native_splash: ^2.3.10
+  flutter_launcher_icons: ^0.13.1
+  internet_connection_checker: ^1.0.0+1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/
+    - assets/splash_logo.png
+    - assets/launcher_icon.png
+    - assets/launcher_icon_foreground.png
+
+flutter_native_splash:
+  color: "#FFF3E0"
+  image: assets/splash_logo.png
+  color_dark: "#FFF3E0"
+  image_dark: assets/splash_logo.png
+  android_12:
+    image: assets/splash_logo.png
+    color: "#FFF3E0"
+  fullscreen: true
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/launcher_icon.png"
+  adaptive_icon_background: "#FFF3E0"
+  adaptive_icon_foreground: "assets/launcher_icon_foreground.png"
+  min_sdk_android: 21
